@@ -1,11 +1,11 @@
-# Aksjerapport – 2026-12-17
+# Aksjerapport – 2026-12-18
 
 Periode: siste 30 handelsdager
 
 | Ticker | Siste kurs | Avkastning (%) | Volatilitet (%) |
 |---|---:|---:|---:|
-| EQNR.OL | 366.30 | -6.37 | 1.95 |
-| DNB.OL | 311.60 | -3.20 | 1.11 |
-| NHY.OL | 65.76 | -3.83 | 1.67 |
-| AAPL | 326.57 | -6.49 | 1.28 |
-| MSFT | 422.29 | -23.87 | 1.99 |
+| EQNR.OL | 371.30 | -2.58 | 1.92 |
+| DNB.OL | 314.30 | -3.53 | 1.09 |
+| NHY.OL | 64.90 | -7.71 | 1.56 |
+| AAPL | 328.73 | -4.41 | 1.27 |
+| MSFT | 439.20 | -17.89 | 2.13 |
