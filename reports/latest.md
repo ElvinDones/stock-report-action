@@ -1,4 +1,4 @@
-# Aksjerapport – 2026-12-31
+# Aksjerapport – 2027-01-01
 
 Periode: siste 30 handelsdager
 
@@ -7,5 +7,5 @@ Periode: siste 30 handelsdager
 | EQNR.OL | 395.10 | -1.10 | 1.78 |
 | DNB.OL | 321.80 | -1.92 | 1.17 |
 | NHY.OL | 65.98 | -2.43 | 1.55 |
-| AAPL | 338.68 | -3.91 | 1.27 |
-| MSFT | 459.58 | -9.41 | 2.11 |
+| AAPL | 337.33 | -4.29 | 1.27 |
+| MSFT | 457.31 | -9.86 | 2.11 |
